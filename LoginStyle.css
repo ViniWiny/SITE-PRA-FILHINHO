@@ -1,0 +1,36 @@
+body {
+	background-color: limegreen;
+	background-image: url('LoginBackground.jpg');
+	display: flex;
+    justify-content: center; /* Centraliza na horizontal */
+    align-items: center;     /* Centraliza na vertical */
+    height: 100vh;           /* Usa 100% da altura da janela do navegador */
+    margin: 0;               /* Remove margens brancas padrão */
+    
+}
+Form {
+	margin: 15px;
+	text-align: center;
+    width: 350px;             /* Define uma largura confortável para os campos */
+    padding: 40px 30px;       /* Cria um ótimo espaço interno (40px cima/baixo, 30px lados) */
+}
+.Usuario {
+    padding: 10px;
+}
+#username {
+    width: 300px;
+    height: 50px;
+}
+#password {
+    width: 300px;
+    height: 50px;
+}
+.Senha {
+    padding: 10px;
+    padding-bottom: 20px;
+}
+#butao {
+    width: 100px;
+    height: 50px;
+    padding: 5px;
+}

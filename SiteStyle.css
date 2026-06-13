@@ -1,0 +1,404 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    background-color: ;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f9;
+    background-color: black;
+
+    background-image: url('HannibalAndWill.jpg'); /* Caminho da sua foto */
+    background-size: cover;          /* Faz a imagem cobrir toda a tela sem distorcer */
+    background-position: center;     /* Centraliza a imagem na tela */
+    background-repeat: no-repeat;    /* Impede que a imagem fique se repetindo */
+    background-attachment: fixed;
+}
+
+/* Container dos botões */
+.menu-abas {
+    display: flex;
+    gap: 10px; /* Espaçamento entre os botões */
+    margin-bottom: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Estilização dos botões */
+#botao1 {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: thistle;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+#botao2 {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: mistyrose;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+#botao3 {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: aquamarine;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+#botao4 {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: lightsteelblue;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+#botao5 {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: lightblue;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+#botao6 {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: white;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+#botao7 {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+#botao1:hover {
+    background-color: plum;
+}
+
+#botao2:hover {
+    background-color: thistle;
+}
+
+#botao3:hover {
+    background-color: MediumAquamarine;
+}
+
+#botao4:hover {
+    background-color: SlateGray;
+}
+
+#botao5:hover {
+    background-color: SteelBlue;
+}
+
+#botao6:hover {
+    background-color: Gainsboro;
+}
+
+#botao7:hover {
+    background-color: #1C1C1C;
+}
+
+/* Conteúdo de cada aba */
+.conteudo-aba {
+    display: none; /* Oculta todas as abas por padrão */
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Exibe apenas a aba que foi clicada */
+.conteudo-aba:target {
+    display: block;
+}
+
+.imagem2 {
+    width: 750px;
+}
+
+/* Configuração para alinhar a imagem e o texto lado a lado */
+.container-flex {
+    display: flex;
+    align-items: flex-start; /* Alinha o texto perfeitamente pelo topo da foto */
+    justify-content: space-between; /* Distribui o espaço igualmente entre os dois */
+    gap: 3%;                 /* Espaçamento flexível entre a foto e o texto */
+    margin-top: 20px;
+    width: 100%;
+}
+
+.imagem2 {
+    width: 48%;
+    max-width: 750px;        /* Mantém o limite máximo que você já usava */
+}
+
+.YouBelongToMeOnlyMe {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;      /* Cantos suavizados para combinar com o site */
+}
+
+.texto-longo {
+    width: 49%;              /* Ocupa o restante do espaço da tela horizontalmente */
+    max-width: 650px;        /* Aumentamos levemente para o texto "respirar" em 100% */
+    line-height: 1.5;        /* Espaçamento confortável entre as linhas */
+    margin: 0;
+    text-align: justify;     /* Opcional: deixa as bordas do texto retas e elegantes */
+}
+
+.texto-longo {
+    max-width: 600px;
+}
+
+#texto1 {
+    max-width: 1210px;
+
+}
+
+.musica-site {
+    display: block;
+    margin: 20px auto; /* Centraliza o player na tela */
+    opacity: 0.8;      /* Deixa ele levemente transparente para combinar com o fundo */
+}
+
+/* Centraliza o container da imagem */
+.imagem3 {
+    text-align: center;   /* Garante o alinhamento central */
+    margin-top: 30px;     /* Dá um espaço legal entre o texto longo e a imagem */
+    margin-bottom: 20px;  /* Espaço na parte de baixo da aba */
+}
+
+
+/* Controla o tamanho e aplica o efeito esticado na foto dos gatinhos */
+.GatosGalaxia {
+    width: 420px;         /* Aumentamos a largura para esticar para os lados */
+    height: 220px;        /* Fixamos a altura um pouco menor para achatar */
+    object-fit: fill;     /* Força a imagem a se esticar completamente para preencher o tamanho acima */
+    
+    display: block;       
+    margin: 0 auto;       /* Mantém centralizado */
+    border-radius: 8px;   
+}
+
+/* Centraliza o bloco da quarta imagem */
+.imagem4 {
+    text-align: center;
+    margin-top: 35px;     /* Dá um recuo confortável após o textão */
+    margin-bottom: 20px;
+}
+
+/* Ajusta o tamanho da imagem CasalBiquinho */
+.CasalBiquinho {
+    width: 500px;         /* Defina a largura ideal (mude o número se quiser maior/menor) */
+    height: auto;         /* Mantém as proporções da foto */
+    display: block;
+    margin: 0 auto;       /* Força o alinhamento no centro */
+    border-radius: 8px;   /* Cantos levemente arredondados */
+}
+
+/* ==========================================================================
+   INTERAÇÃO 1: CUPONS DO AMOR 
+   ========================================================================== */
+.container-cupons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 20px;
+}
+.cupom-card {
+    background: #ebebeb;
+    border: 2px dashed black;
+    border-radius: 10px;
+    padding: 20px;
+    width: 220px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+}
+.cupom-card.resgatado {
+    background: #e0e0e0;
+    border-color: black;
+    opacity: 0.7;
+}
+.btn-cupom {
+    background-color: #212121;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.btn-cupom:disabled {
+    background-color: #888;
+    cursor: not-allowed;
+}
+
+/* ==========================================================================
+   INTERAÇÃO 3: BOTÃO QUE FOGE (POSICIONAMENTO AJUSTADO)
+   ========================================================================== */
+.area-pergunta {
+    text-align: center;
+    padding: 40px 20px;
+    position: relative;
+    min-height: 350px; /* Dá bastante espaço vertical para a brincadeira */
+}
+
+/* ==========================================================================
+   INTERAÇÃO 3: BOTÃO QUE FOGE (CORREÇÃO DE CLIQUE DEFINITIVA)
+   ========================================================================== */
+.botoes-pergunta {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    margin-top: 40px;
+    /* Permite que cliques passem através do fundo da caixinha invisível */
+    pointer-events: none; 
+}
+
+#btnSim {
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    
+    position: absolute;
+    left: calc(50% - 130px); 
+    top: 0;
+    
+    /* Reativa os cliques APENAS no botão SIM e joga ele para a frente de tudo */
+    pointer-events: auto;
+    z-index: 999; 
+}
+
+#btnNao {
+    background-color: #f44336;
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    
+    position: absolute; 
+    left: calc(50% + 30px);   
+    top: 0;
+    transition: all 0.1s ease;
+    
+    /* Reativa os cliques/toques apenas no botão NÃO e mantém em camada inferior */
+    pointer-events: auto;
+    z-index: 1; 
+}
+
+/* ==========================================================================
+   INTERAÇÃO 4: CONTADOR DE TEMPO
+   ========================================================================== */
+.contador-box {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin: 20px auto;
+    max-width: 600px;
+}
+.timer-numeros {
+    font-size: 22px;
+    font-weight: bold;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   INTERAÇÃO 5: CHUVA DE CORAÇÕES
+   ========================================================================== */
+.coracao-particula {
+    position: fixed;
+    pointer-events: none;
+    font-size: 24px;
+    z-index: 9999;
+    animation: subirESumir 1.2s ease-out forwards;
+}
+@keyframes subirESumir {
+    0% {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-120px) scale(1.4);
+        opacity: 0;
+    }
+}
+
+#CasalLindo {
+    text-align: center;
+}
+
+#aba1 {
+    text-align: center;
+}
+
+#aba2 {
+    text-align: center;
+}
+
+#aba3 {
+    text-align: center;
+}
+
+#aba4 {
+    text-align: center;
+}
+
+#aba5 {
+    text-align: center;
+}
+
+#aba6 {
+    text-align: center;
+}
+
+#aba7 {
+    text-align: center;
+}

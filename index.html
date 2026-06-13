@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link rel="stylesheet" href="LoginStyle.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title> FAZ LOGIN LINDINHO:3 </title>
+</head>
+<body>
+
+    <!-- ID corrigido para "formLogin" (letra minúscula) para alinhar com o JavaScript -->
+    <form id="formLogin"> 
+        <div class="Usuario" id="User">
+            <input type="text" id="username" placeholder="Usuário" required>
+        </div>
+        <div class="Senha" id="Passcode">
+            <input type="password" id="password" placeholder="Senha" required>
+        </div>
+        <div class="butão" id="button">
+            <button type="submit" id="butao">Entrar</button>
+        </div>
+    </form>
+
+    <script>
+        const usuarioPredefinido = "Filhinho";
+        const senhaPredefinida = "081107";
+
+        // Agora o ID coincide perfeitamente com o elemento do formulário
+        document.getElementById('formLogin').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            let userDigitado = document.getElementById('username').value;
+            let senhaDigitada = document.getElementById('password').value;
+
+            if (userDigitado === usuarioPredefinido && senhaDigitada === senhaPredefinida) {
+                alert("Login realizado com sucesso!");
+                window.location.href = "NazarSite.html";
+            } else {
+                alert("Usuário ou senha incorretos!");
+            }
+        });
+    </script>
+</body>
+</html>
